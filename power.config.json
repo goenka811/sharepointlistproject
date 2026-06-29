@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "appId": "dd9307b6-8f47-4e0d-b059-feaae47efee2",
+  "appDisplayName": "Sharepoint List App",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "ebf65706-cf30-e1c8-aa09-a9e6fd6edbac",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "1cc275d0-83a6-4a15-b9ed-b51a486aaa2a": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+      "displayName": "SharePoint",
+      "dataSources": [
+        "customerservicefaqs"
+      ],
+      "dataSets": {
+        "https://kainosia.sharepoint.com/sites/KainosPoCSite": {
+          "dataSources": {
+            "customerservicefaqs": {
+              "tableName": "Customer%20Service%20FAQs"
+            }
+          }
+        }
+      }
+    }
+  },
+  "databaseReferences": {}
+}

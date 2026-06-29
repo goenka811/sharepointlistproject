@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(canvas-apps:canvas-app)",
+      "Skill(canvas-apps:canvas-app:*)"
+    ]
+  }
+}
