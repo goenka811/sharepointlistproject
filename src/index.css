@@ -5,10 +5,10 @@
     'Helvetica Neue', Arial, sans-serif;
 
   /* Neutral palette */
-  --color-bg:               #F4F6F9;
+  --color-bg:               #ECEEFF;
   --color-surface:          #FFFFFF;
-  --color-border:           #E4E7EC;
-  --color-border-subtle:    #F0F2F5;
+  --color-border:           #DDE1F5;
+  --color-border-subtle:    #F0F2FD;
 
   --color-text-primary:     #111827;
   --color-text-secondary:   #4B5563;
@@ -20,15 +20,18 @@
   --color-accent-light:     #EEF2FF;
   --color-accent-text:      #3730A3;
 
-  /* Status badge tokens */
-  --badge-success-bg:       #ECFDF5;
-  --badge-success-text:     #065F46;
-  --badge-warning-bg:       #FFFBEB;
-  --badge-warning-text:     #92400E;
-  --badge-error-bg:         #FEF2F2;
-  --badge-error-text:       #991B1B;
-  --badge-neutral-bg:       #F3F4F6;
-  --badge-neutral-text:     #374151;
+  /* Header gradient */
+  --gradient-header: linear-gradient(135deg, #4F46E5 0%, #7C3AED 55%, #9333EA 100%);
+
+  /* Status badge tokens — more vivid */
+  --badge-success-bg:       #BBF7D0;
+  --badge-success-text:     #14532D;
+  --badge-warning-bg:       #FDE68A;
+  --badge-warning-text:     #78350F;
+  --badge-error-bg:         #FECACA;
+  --badge-error-text:       #7F1D1D;
+  --badge-neutral-bg:       #E0E7FF;
+  --badge-neutral-text:     #3730A3;
 
   /* Spacing scale (4 px base) */
   --space-1:  4px;
